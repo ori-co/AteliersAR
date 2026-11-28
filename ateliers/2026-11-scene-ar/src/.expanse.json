@@ -128,66 +128,6 @@
       "name": "fusee.glb",
       "order": 1
     },
-    "51a91a87-f17a-4378-a12d-0772da6ae6d2": {
-      "id": "51a91a87-f17a-4378-a12d-0772da6ae6d2",
-      "position": [
-        0,
-        0,
-        0.8976314970358152
-      ],
-      "rotation": [
-        4.3297802811774664e-17,
-        0.7071067811865476,
-        0.7071067811865475,
-        -4.329780281177467e-17
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "geometry": null,
-      "material": null,
-      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
-      "components": {},
-      "name": "Cible d'image - Tonies",
-      "imageTarget": {
-        "name": "Tonies"
-      },
-      "order": 4.139191317678198,
-      "disabled": true
-    },
-    "c68f9029-26a2-4134-bcb9-0e90043d554e": {
-      "id": "c68f9029-26a2-4134-bcb9-0e90043d554e",
-      "position": [
-        -0.01,
-        0,
-        0
-      ],
-      "rotation": [
-        0.7071067811865475,
-        0,
-        0,
-        0.7071067811865476
-      ],
-      "scale": [
-        0.01,
-        0.01,
-        0.01
-      ],
-      "geometry": null,
-      "material": null,
-      "parentId": "51a91a87-f17a-4378-a12d-0772da6ae6d2",
-      "components": {},
-      "gltfModel": {
-        "src": {
-          "type": "asset",
-          "asset": "assets/tonies.glb"
-        }
-      },
-      "name": "tonies.glb",
-      "order": 1
-    },
     "3d17448c-714b-4f50-a85c-0ec6bfda01ea": {
       "id": "3d17448c-714b-4f50-a85c-0ec6bfda01ea",
       "position": [
@@ -370,14 +310,14 @@
     "9bb21a7d-9652-4a91-9352-8ea09c2f761d": {
       "id": "9bb21a7d-9652-4a91-9352-8ea09c2f761d",
       "position": [
-        -0.032071841598507775,
-        -0.1840479928072518,
-        0
+        -0.03207184159850773,
+        -0.18404799280725176,
+        0.037416126480228795
       ],
       "rotation": [
         0.7071067811865475,
         0,
-        0,
+        -5.036710826295211e-49,
         0.7071067811865476
       ],
       "scale": [
@@ -520,6 +460,65 @@
         }
       },
       "name": "starwars.glb",
+      "order": 1
+    },
+    "7b9fa7dc-6c9f-479b-9252-f6919d9b5c9f": {
+      "id": "7b9fa7dc-6c9f-479b-9252-f6919d9b5c9f",
+      "position": [
+        3,
+        0,
+        0
+      ],
+      "rotation": [
+        -4.329780281177466e-17,
+        -0.7071067811865476,
+        -0.7071067811865475,
+        4.329780281177467e-17
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "Cible d'image - Loulou",
+      "imageTarget": {
+        "name": "Loulou"
+      },
+      "order": 10.139191317678197
+    },
+    "413d8b86-6c45-4805-b412-a6aea9cddf59": {
+      "id": "413d8b86-6c45-4805-b412-a6aea9cddf59",
+      "position": [
+        0.06040178553051588,
+        0.04530651043084078,
+        0
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.002997503147936312,
+        0.002997503147936312,
+        0.002997503147936312
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "7b9fa7dc-6c9f-479b-9252-f6919d9b5c9f",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/loulou.glb"
+        }
+      },
+      "name": "loulou.glb",
       "order": 1
     }
   },

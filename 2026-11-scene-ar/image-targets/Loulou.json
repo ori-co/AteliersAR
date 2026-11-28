@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 360,
+    "left": 412,
+    "width": 2271,
+    "height": 3028,
+    "isRotated": true,
+    "originalWidth": 3096,
+    "originalHeight": 4128
+  },
+  "imagePath": "image-targets/Loulou_luminance.png",
+  "metadata": null,
+  "name": "Loulou",
+  "resources": {
+    "originalImage": "Loulou_original.png",
+    "croppedImage": "Loulou_cropped.png",
+    "thumbnailImage": "Loulou_thumbnail.png",
+    "luminanceImage": "Loulou_luminance.png"
+  },
+  "created": 1795882346371,
+  "updated": 1795882346371
+}
