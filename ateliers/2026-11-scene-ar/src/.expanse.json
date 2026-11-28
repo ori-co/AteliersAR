@@ -6,7 +6,7 @@
       "id": "47699d9e-18a5-4f88-a4f9-b8be92e8f74a",
       "light": {
         "type": "ambient",
-        "intensity": 1
+        "intensity": 0.2
       },
       "material": null,
       "name": "Ambient Light",
@@ -27,7 +27,8 @@
         1
       ],
       "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
-      "order": 0.4038940050501252
+      "order": 0.4038940050501252,
+      "hidden": false
     },
     "a608ddd9-9379-464d-966f-5d8d8674c83c": {
       "camera": {
@@ -66,36 +67,6 @@
       "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
       "order": 1.0308214152219775
     },
-    "ac1989e3-3b71-49e2-a05f-e682aeb18c36": {
-      "components": {},
-      "geometry": null,
-      "id": "ac1989e3-3b71-49e2-a05f-e682aeb18c36",
-      "light": {
-        "intensity": 1,
-        "type": "spot"
-      },
-      "material": null,
-      "name": "Directional Light",
-      "position": [
-        20,
-        50,
-        10
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
-      "order": 0.6644431107322474,
-      "disabled": true
-    },
     "680d0a19-c2a8-4db3-9103-2b3c050bc7e3": {
       "id": "680d0a19-c2a8-4db3-9103-2b3c050bc7e3",
       "position": [
@@ -122,7 +93,8 @@
       "imageTarget": {
         "name": "planete-fusee"
       },
-      "order": 3.139191317678198
+      "order": 3.139191317678198,
+      "hidden": false
     },
     "e8a7a975-de05-4ba3-8230-1f73e281738e": {
       "id": "e8a7a975-de05-4ba3-8230-1f73e281738e",
@@ -154,6 +126,104 @@
       },
       "name": "fusee.glb",
       "order": 1
+    },
+    "51a91a87-f17a-4378-a12d-0772da6ae6d2": {
+      "id": "51a91a87-f17a-4378-a12d-0772da6ae6d2",
+      "position": [
+        0,
+        0,
+        0.8976314970358152
+      ],
+      "rotation": [
+        4.3297802811774664e-17,
+        0.7071067811865476,
+        0.7071067811865475,
+        -4.329780281177467e-17
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "Cible d'image - Tonies",
+      "imageTarget": {
+        "name": "Tonies"
+      },
+      "order": 4.139191317678198
+    },
+    "c68f9029-26a2-4134-bcb9-0e90043d554e": {
+      "id": "c68f9029-26a2-4134-bcb9-0e90043d554e",
+      "position": [
+        -0.01,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "51a91a87-f17a-4378-a12d-0772da6ae6d2",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/tonies.glb"
+        }
+      },
+      "name": "tonies.glb",
+      "order": 1
+    },
+    "3d17448c-714b-4f50-a85c-0ec6bfda01ea": {
+      "id": "3d17448c-714b-4f50-a85c-0ec6bfda01ea",
+      "position": [
+        0,
+        1,
+        2
+      ],
+      "rotation": [
+        0,
+        0.3826834323650898,
+        0,
+        0.9238795325112867
+      ],
+      "scale": [
+        1.0000000000000002,
+        1,
+        1.0000000000000002
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "light": {
+        "type": "area",
+        "intensity": 0.8,
+        "shadowCamera": [
+          -1,
+          1,
+          1,
+          -1,
+          0.5,
+          10
+        ],
+        "width": 2,
+        "height": 2
+      },
+      "name": "Directional Light",
+      "order": 0.8395144078570889
     }
   },
   "spaces": {
