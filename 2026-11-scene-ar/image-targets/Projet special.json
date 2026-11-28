@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 693,
+    "left": 372,
+    "width": 2310,
+    "height": 3080,
+    "isRotated": true,
+    "originalWidth": 3096,
+    "originalHeight": 4128
+  },
+  "imagePath": "image-targets/Projet special_luminance.png",
+  "metadata": null,
+  "name": "Projet special",
+  "resources": {
+    "originalImage": "Projet special_original.png",
+    "croppedImage": "Projet special_cropped.png",
+    "thumbnailImage": "Projet special_thumbnail.png",
+    "luminanceImage": "Projet special_luminance.png"
+  },
+  "created": 1795878964307,
+  "updated": 1795878964307
+}

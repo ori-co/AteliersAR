@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 660,
+    "left": 363,
+    "width": 2346,
+    "height": 3128,
+    "isRotated": true,
+    "originalWidth": 3096,
+    "originalHeight": 4128
+  },
+  "imagePath": "image-targets/StarWars_luminance.png",
+  "metadata": null,
+  "name": "StarWars",
+  "resources": {
+    "originalImage": "StarWars_original.png",
+    "croppedImage": "StarWars_cropped.png",
+    "thumbnailImage": "StarWars_thumbnail.png",
+    "luminanceImage": "StarWars_luminance.png"
+  },
+  "created": 1795878969010,
+  "updated": 1795878969010
+}

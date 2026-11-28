@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 392,
+    "left": 320,
+    "width": 2343,
+    "height": 3124,
+    "isRotated": true,
+    "originalWidth": 3096,
+    "originalHeight": 4128
+  },
+  "imagePath": "image-targets/Projet Sapin 28_luminance.png",
+  "metadata": null,
+  "name": "Projet Sapin 28",
+  "resources": {
+    "originalImage": "Projet Sapin 28_original.png",
+    "croppedImage": "Projet Sapin 28_cropped.png",
+    "thumbnailImage": "Projet Sapin 28_thumbnail.png",
+    "luminanceImage": "Projet Sapin 28_luminance.png"
+  },
+  "created": 1795878946459,
+  "updated": 1795878946459
+}

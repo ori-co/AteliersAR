@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 382,
+    "left": 409,
+    "width": 2337,
+    "height": 3116,
+    "isRotated": true,
+    "originalWidth": 3096,
+    "originalHeight": 4128
+  },
+  "imagePath": "image-targets/Fhone extraterrestre_luminance.png",
+  "metadata": null,
+  "name": "Fhone extraterrestre",
+  "resources": {
+    "originalImage": "Fhone extraterrestre_original.png",
+    "croppedImage": "Fhone extraterrestre_cropped.png",
+    "thumbnailImage": "Fhone extraterrestre_thumbnail.png",
+    "luminanceImage": "Fhone extraterrestre_luminance.png"
+  },
+  "created": 1795878959267,
+  "updated": 1795878959267
+}

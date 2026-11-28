@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 320,
+    "left": 316,
+    "width": 2400,
+    "height": 3200,
+    "isRotated": true,
+    "originalWidth": 3096,
+    "originalHeight": 4128
+  },
+  "imagePath": "image-targets/42F_luminance.png",
+  "metadata": null,
+  "name": "42F",
+  "resources": {
+    "originalImage": "42F_original.png",
+    "croppedImage": "42F_cropped.png",
+    "thumbnailImage": "42F_thumbnail.png",
+    "luminanceImage": "42F_luminance.png"
+  },
+  "created": 1795878951593,
+  "updated": 1795878951593
+}
